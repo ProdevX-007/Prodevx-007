@@ -1,46 +1,114 @@
-👋 Hi, I'm Firouz Ahmad Sharifi
+# 👋 Welcome to My Profile!
 
-💻 Creative Software Developer from Afghanistan
+<div align="center">
 
-🚀 About Me
+![Prodev X](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Prodev%20X&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=gradient)
 
-Hello! 👋
-I’m a dedicated Software Developer who loves turning ideas into functional and beautiful digital products.
+</div>
 
-I enjoy building full-stack web applications, exploring new technologies, and solving real-world problems through clean and efficient code.
+## 👨‍💻 About Me
 
-🚀 I’m currently working on improving my personal projects and open-source contributions
-📘 I’m currently learning advanced Java, Python, and modern web development (HTML, CSS, JavaScript)
-👨‍💻 You can find all my work here on my GitHub repositories
-✨ Fun fact: I believe every great project starts with a small idea and a lot of passion!
-🌐 Connect With Me
-GitHub: https://github.com/your-username
-Telegram: your-telegram-link
-Email: your-email@gmail.com
-🛠️ Languages and Tools
-👨‍💻 Programming Languages
+<div align="center">
 
-Java • Python • JavaScript • HTML • CSS • C • C++ • PHP • SQL • TypeScript
+![Profile Views](https://komarev.com/ghpvc/?username=ProdivX-700&label=Profile%20Views&color=0e75b6&style=flat)
 
-🧰 Frameworks & Libraries
+</div>
 
-React • Node.js • Express.js • Bootstrap • Tailwind CSS • Laravel • Vue.js • TensorFlow • Pandas • NumPy
+**Hi there! I'm Mohammad Aqball Hakimi** 👋
 
-🗄️ Databases & Hosting
+🎓 **Software Engineer** passionate about creating innovative solutions
 
-MongoDB • MySQL • PostgreSQL • SQLite • Vercel • Heroku • GitHub Pages
+🎨 **Background in Photography & Design** - Bringing creativity to code
 
-💻 Tools & Software
+🚀 **Currently expanding my skills** in Web Development & Programming
 
-VS Code • Git • GitHub • Postman • Linux • Adobe Tools • Jupyter Notebook
+💡 **Love learning new things** every day and challenging myself to grow both creatively and technically
 
-📊 GitHub Stats
+---
 
-🐍 Contribution Snake
+## 🛠️ Technologies & Tools
 
-📈 Learning Path
-Java ☕
-Python 🐍
-JavaScript 🌐
-Full Stack Development 🚀
-APIs & Backend Development ⚙️
+### 💻 Frontend Development
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
+  <img src="https://img.shields.io/badge/JavaFX-007396?style=for-the-badge&logo=java&logoColor=white" alt="JavaFX" />
+  <img src="https://img.shields.io/badge/Desktop_Apps-007396?style=for-the-badge&logo=windows&logoColor=white" alt="Desktop" />
+  <img src="https://img.shields.io/badge/Mobile_Dev-007396?style=for-the-badge&logo=android&logoColor=white" alt="Mobile" />
+</p>
+
+### ⚙️ Backend Development
+<p align="center">
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" alt="Java" />
+</p>
+
+### 🧰 Development Tools
+<p align="center">
+  <img src="https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
+  <img src="https://img.shields.io/badge/IntelliJ-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" alt="IntelliJ" />
+  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white" alt="Eclipse" />
+  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Terminal-000000?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Terminal" />
+</p>
+
+---
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ProdivX-700&show_icons=true&theme=radical&count_private=true&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ProdivX-700&layout=compact&theme=radical&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=ProdivX-700&theme=radical&hide_border=true)
+
+</div>
+
+---
+
+## 🎯 What I Do
+
+<div align="center">
+
+| 🌐 Web Development | 📱 Mobile Apps | 🖥️ Desktop Apps |
+|:---:|:---:|:---:|
+| Building responsive web apps with React | Creating cross-platform mobile solutions | Developing robust desktop applications |
+
+</div>
+
+---
+
+## 📫 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-ProdivX--700-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProdivX-700)
+[![Telegram](https://img.shields.io/badge/Telegram-@aqball007-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aqball007)
+[![Gmail](https://img.shields.io/badge/Gmail-mohammadaqballhakimi@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadaqballhakimi@gmail.com)
+
+</div>
+
+---
+
+## 💬 Quote
+
+<div align="center">
+
+> *"Every great developer you know got there by solving problems they were unqualified to solve until they actually did it."*
+
+</div>
+
+---
+
+<div align="center">
+
+### Thanks for visiting my profile! 🎉
+
+**Happy Coding!** 💻✨
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer)
+
+</div>
