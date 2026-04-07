@@ -10,7 +10,7 @@
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=ProdivX-700&label=Profile%20Views&color=0e75b6&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=ProdevX-007&label=Profile%20Views&color=0e75b6&style=flat)
 
 </div>
 
@@ -33,8 +33,9 @@
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" />
   <img src="https://img.shields.io/badge/JavaFX-007396?style=for-the-badge&logo=java&logoColor=white" alt="JavaFX" />
-  <img src="https://img.shields.io/badge/Desktop_Apps-007396?style=for-the-badge&logo=windows&logoColor=white" alt="Desktop" />
-  <img src="https://img.shields.io/badge/Mobile_Dev-007396?style=for-the-badge&logo=android&logoColor=white" alt="Mobile" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
 
 ### ⚙️ Backend Development
@@ -59,11 +60,11 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ProdivX-700&show_icons=true&theme=radical&count_private=true&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ProdevX-007&show_icons=true&theme=radical&count_private=true&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ProdivX-700&layout=compact&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ProdevX-007&layout=compact&theme=radical&hide_border=true)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=ProdivX-700&theme=radical&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com?user=ProdevX-007&theme=radical&hide_border=true)
 
 </div>
 
@@ -75,7 +76,7 @@
 
 | 🌐 Web Development | 📱 Mobile Apps | 🖥️ Desktop Apps |
 |:---:|:---:|:---:|
-| Building responsive web apps with React | Creating cross-platform mobile solutions | Developing robust desktop applications |
+| Building responsive web apps | Creating cross-platform mobile solutions | Developing robust desktop applications |
 
 </div>
 
@@ -85,7 +86,7 @@
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-ProdivX--700-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProdivX-700)
+[![GitHub](https://img.shields.io/badge/GitHub-ProdevX--007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ProdevX-007)
 [![Telegram](https://img.shields.io/badge/Telegram-@aqball007-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/aqball007)
 [![Gmail](https://img.shields.io/badge/Gmail-mohammadaqballhakimi@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohammadaqballhakimi@gmail.com)
 
